@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Přihlašujte se na weby klíči SSH z GrabSHellAgent. Soukromý klíč nikdy neopustí agenta."},
+  "choose": {"message": "Vybrat klíč z GrabSHellAgent"},
+  "waiting": {"message": "Čekání na GrabSHellAgent …"},
+  "confirm_account": { "message": "Podepsáno. Zkontrolujte jméno a potvrďte na stránce vytvoření účtu." },
+  "file_only": {"message": "Tato stránka přijímá jen soubor soukromého klíče. Agent ho nikdy nevydá, proto ho zde nelze použít."},
+  "status_ready": {"message": "Připraveno, klíče: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Otevřete přihlašovací stránku a použijte na ní agenta."},
+  "enabled": {"message": "Na tomto webu se rozpoznává přihlášení klíčem SSH."},
+  "disabled": {"message": "Na tomto webu není povoleno."},
+  "enable": {"message": "Povolit na tomto webu"},
+  "disable": {"message": "Zakázat na tomto webu"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 nebo novější není nainstalován."},
+  "error_no_agent": {"message": "GrabSHellAgent neběží."},
+  "error_old_agent": {"message": "GrabSHellAgent je příliš starý. Aktualizujte ho."},
+  "error_no_keys": {"message": "GrabSHellAgent zatím nemá žádné klíče."},
+  "error_busy": {"message": "GrabSHellAgent už klade otázku."},
+  "error_expired": {"message": "Trvalo to příliš dlouho. Zkuste to znovu."},
+  "error_refused": {"message": "Klíč nebyl použit."},
+  "error_bad_request": {"message": "GrabSHellAgent nepřijímá požadavek této stránky."},
+  "error_changed": {"message": "Stránka nefunguje podle očekávání. Přihlaste se jiným způsobem."}
+}

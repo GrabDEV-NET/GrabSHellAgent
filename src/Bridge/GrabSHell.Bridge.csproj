@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Without UI and platform-neutral, so that the way from the browser to the agent can be tested on Linux/WSL. WinExe only avoids a console window. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>GrabSHellBridge</AssemblyName>
+    <RootNamespace>GrabSHell.Bridge</RootNamespace>
+    <ApplicationIcon>..\Agent\Assets\agent.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Keys\GrabSHell.Keys.csproj" />
+    <Content Include="GrabSHellBridge.*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

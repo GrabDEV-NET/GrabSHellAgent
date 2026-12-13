@@ -1,0 +1,28 @@
+DATENSCHUTZ IN GRABSHELL, GRABSHELLAGENT UND GRABKEYGEN
+Stand: Dezember 2026
+
+Diese Hinweise erklären, welche Daten die Programme verarbeiten. Sie ergänzen die Datenschutzerklärung von GrabDEV, die auch Website, Portal und Update-Dienst beschreibt: https://grabdev.net/datenschutz
+
+1. Verantwortlicher
+GrabDEV David Moes & Gerard Grommek GbR, Anschriften im Impressum: https://grabdev.net/impressum. E-Mail: info@grabdev.net.
+
+2. Grundsatz: alles bleibt auf deinem PC
+Sitzungen, Ordner, Zugangsdaten, Schlüssel, bekannte Host-Keys, die Zwischenablage-Liste, Einstellungen, Lizenz und Testzeitraum speichern die Programme nur auf deinem PC, im Ordner %APPDATA%\GrabSHell. Gespeicherte Passwörter und Passphrasen sind mit der Datenschutzfunktion von Windows (DPAPI) für dein Windows-Konto verschlüsselt. Die Programme haben kein Konto bei uns, senden uns keine Nutzungsdaten, keine Absturzberichte und keine Statistiken und enthalten keine Werbung und keine Dienste Dritter.
+
+3. Verbindungen, die du selbst aufbaust
+SSH-, SFTP-, Tunnel-, Datenbank- und serielle Verbindungen gehen direkt von deinem PC zu dem Ziel, das du angibst; wir sind daran nicht beteiligt und sehen davon nichts. Was dabei übertragen wird, bestimmst du; für die Verarbeitung auf den Zielsystemen sind deren Betreiber verantwortlich. Team-Dateien und Exporte entstehen nur, wenn du sie anlegst, und gehen nur dorthin, wohin du sie gibst.
+
+4. Suche nach Updates
+GrabSHell, GrabSHellAgent und GrabKEYgen können in dem Abstand, den du in den Einstellungen wählst (täglich, wöchentlich, monatlich oder nie), nach einer neuen Version suchen. Dazu rufen sie über HTTPS eine Datei vom Update-Dienst ab (https://updates.grabdev.net/<Programm>/latest.json). Die Anfrage enthält keine Angaben über dich, deinen PC, deine Lizenz oder die installierte Version. Der Server sieht wie beim Aufruf einer Webseite nur die IP-Adresse und den Zeitpunkt; der Update-Dienst wird über Cloudflare erreicht und auf Servern von ETH-Services in Deutschland betrieben, die Protokolle werden nach 14 Tagen gelöscht (Einzelheiten in der Datenschutzerklärung). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist, dich über Sicherheits- und Fehlerbehebungen zu informieren. Ein Update wird nur nach deiner Bestätigung vom selben Server heruntergeladen und vor dem Start anhand von Größe und Prüfsumme geprüft. Mit „nie“ findet keine Anfrage statt.
+
+5. Lizenz
+Ein Lizenzschlüssel enthält Edition, Anzahl der Plätze, gegebenenfalls die Laufzeit und den Namen des Lizenznehmers. Er wird ohne Verbindung zu uns auf deinem PC geprüft. Lizenzen aus dem Portal beschreibt die Datenschutzerklärung des Portals.
+
+6. GrabSHellAgent und Browsererweiterung
+Der Agent hält deine Schlüssel nur auf deinem PC; private Schlüssel verlassen ihn nie. Die Browsererweiterung ist nur auf Seiten aktiv, die du freigibst. Klickst du dort auf ihren Knopf, gibt sie die Adresse der Seite und den zu unterschreibenden Text an den Agent weiter; die Seite erhält deinen öffentlichen Schlüssel und die Unterschrift. Die Erweiterung sendet nichts an uns oder an Dritte. Welche Seiten du freigegeben hast, speichern nur dein Browser und der Agent.
+
+7. Löschen
+Deinstallieren entfernt die Programme. Deine Daten im Ordner %APPDATA%\GrabSHell bleiben für eine spätere Installation erhalten; du kannst den Ordner jederzeit selbst löschen.
+
+8. Deine Rechte
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch gegen Verarbeitungen nach Art. 6 Abs. 1 lit. f DSGVO, sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Schreib uns dazu an info@grabdev.net.

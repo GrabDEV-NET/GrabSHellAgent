@@ -1,0 +1,22 @@
+{
+  "description": {"message": "GrabSHellAgent の SSH 鍵でウェブサイトにログインします。秘密鍵がエージェントから出ることはありません。"},
+  "choose": {"message": "GrabSHellAgent から鍵を選択"},
+  "waiting": {"message": "GrabSHellAgent を待っています …"},
+  "confirm_account": { "message": "署名しました。名前を確認し、ページで確定するとアカウントが作成されます。" },
+  "file_only": {"message": "このページは秘密鍵ファイルしか受け付けません。エージェントは秘密鍵を渡さないため、ここでは使用できません。"},
+  "status_ready": {"message": "準備完了、鍵: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "エージェントを使うにはログインページを開いてください。"},
+  "enabled": {"message": "このサイトでは SSH 鍵によるログインを認識します。"},
+  "disabled": {"message": "このサイトでは有効になっていません。"},
+  "enable": {"message": "このサイトで有効にする"},
+  "disable": {"message": "このサイトで無効にする"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 以降がインストールされていません。"},
+  "error_no_agent": {"message": "GrabSHellAgent が実行されていません。"},
+  "error_old_agent": {"message": "GrabSHellAgent が古すぎます。更新してください。"},
+  "error_no_keys": {"message": "GrabSHellAgent にはまだ鍵がありません。"},
+  "error_busy": {"message": "GrabSHellAgent はすでに確認中です。"},
+  "error_expired": {"message": "時間がかかりすぎました。もう一度お試しください。"},
+  "error_refused": {"message": "鍵は使用されませんでした。"},
+  "error_bad_request": {"message": "GrabSHellAgent はこのページの要求を受け付けません。"},
+  "error_changed": {"message": "ページが想定どおりに動作しません。別の方法でログインしてください。"}
+}

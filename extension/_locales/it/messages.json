@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Accedi ai siti web con le chiavi SSH di GrabSHellAgent. La chiave privata non lascia mai l’agente."},
+  "choose": {"message": "Scegli la chiave da GrabSHellAgent"},
+  "waiting": {"message": "In attesa di GrabSHellAgent …"},
+  "confirm_account": { "message": "Firmato. Controlla il nome e conferma nella pagina per creare l’account." },
+  "file_only": {"message": "Questa pagina accetta solo il file della chiave privata. L’agente non lo consegna mai, quindi qui non è utilizzabile."},
+  "status_ready": {"message": "Pronto, chiavi: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Apri una pagina di accesso per usare l’agente."},
+  "enabled": {"message": "Su questo sito gli accessi con chiave SSH vengono riconosciuti."},
+  "disabled": {"message": "Non attivo su questo sito."},
+  "enable": {"message": "Attiva su questo sito"},
+  "disable": {"message": "Disattiva su questo sito"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 o più recente non è installato."},
+  "error_no_agent": {"message": "GrabSHellAgent non è in esecuzione."},
+  "error_old_agent": {"message": "GrabSHellAgent è troppo vecchio. Aggiornalo."},
+  "error_no_keys": {"message": "GrabSHellAgent non ha ancora chiavi."},
+  "error_busy": {"message": "GrabSHellAgent sta già facendo una domanda."},
+  "error_expired": {"message": "Tempo scaduto. Riprova."},
+  "error_refused": {"message": "La chiave non è stata usata."},
+  "error_bad_request": {"message": "GrabSHellAgent non accetta la richiesta di questa pagina."},
+  "error_changed": {"message": "La pagina non funziona come previsto. Accedi in un altro modo."}
+}

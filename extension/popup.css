@@ -1,0 +1,12 @@
+body { margin: 0; padding: 16px; width: 300px; background: linear-gradient(135deg, #0b1118, #10262f); color: #f1f5f9; font: 14px/1.45 "Segoe UI", system-ui, sans-serif; }
+header { display: flex; gap: 12px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #22d3ee; }
+header b { display: block; font-size: 16px; }
+#status { font-size: 12px; color: #94a3b8; }
+#status.ok { color: #4ade80; }
+#status.bad { color: #fbbf24; }
+#site { margin: 14px 0 4px; font-weight: 600; color: #67e8f9; overflow-wrap: anywhere; }
+#text { margin: 0 0 14px; color: #cbd5e1; }
+button { width: 100%; padding: 9px; border: 0; border-radius: 7px; background: #1d4ed8; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { background: #2563eb; }
+button.off { background: #334155; }
+button:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }

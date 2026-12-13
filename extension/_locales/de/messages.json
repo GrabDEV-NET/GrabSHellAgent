@@ -1,0 +1,22 @@
+{
+  "description": { "message": "Melde dich mit den SSH-Schlüsseln von GrabSHellAgent auf Webseiten an. Der private Schlüssel verlässt den Agent nie." },
+  "choose": { "message": "Schlüssel aus GrabSHellAgent wählen" },
+  "waiting": { "message": "Warte auf GrabSHellAgent …" },
+  "confirm_account": { "message": "Unterschrieben. Prüfe den Namen und bestätige auf der Seite, um das Konto anzulegen." },
+  "file_only": { "message": "Diese Seite nimmt nur die private Schlüsseldatei an. Der Agent gibt sie nie heraus, deshalb geht die Anmeldung hier nicht mit ihm." },
+  "status_ready": { "message": "Bereit, Schlüssel: $KEYS$", "placeholders": { "keys": { "content": "$1" } } },
+  "not_here": { "message": "Öffne eine Anmeldeseite, um den Agent dort zu nutzen." },
+  "enabled": { "message": "Anmeldungen mit SSH-Schlüssel werden auf dieser Seite erkannt." },
+  "disabled": { "message": "Auf dieser Seite nicht aktiviert." },
+  "enable": { "message": "Auf dieser Seite aktivieren" },
+  "disable": { "message": "Auf dieser Seite abschalten" },
+  "error_no_host": { "message": "GrabSHell 0.1.11 oder neuer ist nicht installiert." },
+  "error_no_agent": { "message": "GrabSHellAgent läuft nicht." },
+  "error_old_agent": { "message": "GrabSHellAgent ist zu alt. Bitte aktualisieren." },
+  "error_no_keys": { "message": "GrabSHellAgent hat noch keine Schlüssel." },
+  "error_busy": { "message": "GrabSHellAgent stellt gerade schon eine Frage." },
+  "error_expired": { "message": "Das hat zu lange gedauert. Bitte erneut versuchen." },
+  "error_refused": { "message": "Der Schlüssel wurde nicht verwendet." },
+  "error_bad_request": { "message": "GrabSHellAgent nimmt die Anfrage dieser Seite nicht an." },
+  "error_changed": { "message": "Die Seite verhält sich anders als erwartet. Bitte melde dich auf einem anderen Weg an." }
+}

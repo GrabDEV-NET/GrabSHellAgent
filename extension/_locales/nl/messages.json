@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Meld je op websites aan met de SSH-sleutels van GrabSHellAgent. De privésleutel verlaat de agent nooit."},
+  "choose": {"message": "Sleutel uit GrabSHellAgent kiezen"},
+  "waiting": {"message": "Wachten op GrabSHellAgent …"},
+  "confirm_account": { "message": "Ondertekend. Controleer de naam en bevestig op de pagina om het account aan te maken." },
+  "file_only": {"message": "Deze pagina accepteert alleen het privésleutelbestand. De agent geeft dat nooit af en is hier dus niet bruikbaar."},
+  "status_ready": {"message": "Gereed, sleutels: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Open een aanmeldpagina om de agent te gebruiken."},
+  "enabled": {"message": "Aanmeldingen met een SSH-sleutel worden op deze site herkend."},
+  "disabled": {"message": "Niet ingeschakeld op deze site."},
+  "enable": {"message": "Op deze site inschakelen"},
+  "disable": {"message": "Op deze site uitschakelen"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 of nieuwer is niet geïnstalleerd."},
+  "error_no_agent": {"message": "GrabSHellAgent is niet actief."},
+  "error_old_agent": {"message": "GrabSHellAgent is te oud. Werk het bij."},
+  "error_no_keys": {"message": "GrabSHellAgent heeft nog geen sleutels."},
+  "error_busy": {"message": "GrabSHellAgent stelt al een vraag."},
+  "error_expired": {"message": "Dat duurde te lang. Probeer het opnieuw."},
+  "error_refused": {"message": "De sleutel is niet gebruikt."},
+  "error_bad_request": {"message": "GrabSHellAgent accepteert het verzoek van deze pagina niet."},
+  "error_changed": {"message": "De pagina werkt niet zoals verwacht. Meld je op een andere manier aan."}
+}

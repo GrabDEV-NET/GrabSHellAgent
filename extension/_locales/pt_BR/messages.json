@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Entre em sites com as chaves SSH do GrabSHellAgent. A chave privada nunca sai do agente."},
+  "choose": {"message": "Escolher chave do GrabSHellAgent"},
+  "waiting": {"message": "Aguardando o GrabSHellAgent …"},
+  "confirm_account": { "message": "Assinado. Confira o nome e confirme na página para criar a conta." },
+  "file_only": {"message": "Esta página só aceita o arquivo da chave privada. O agente nunca o entrega, então não pode ser usado aqui."},
+  "status_ready": {"message": "Pronto, chaves: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Abra uma página de login para usar o agente."},
+  "enabled": {"message": "Logins com chave SSH são reconhecidos neste site."},
+  "disabled": {"message": "Não ativado neste site."},
+  "enable": {"message": "Ativar neste site"},
+  "disable": {"message": "Desativar neste site"},
+  "error_no_host": {"message": "O GrabSHell 0.1.11 ou mais recente não está instalado."},
+  "error_no_agent": {"message": "O GrabSHellAgent não está em execução."},
+  "error_old_agent": {"message": "O GrabSHellAgent é antigo demais. Atualize-o."},
+  "error_no_keys": {"message": "O GrabSHellAgent ainda não tem chaves."},
+  "error_busy": {"message": "O GrabSHellAgent já está fazendo uma pergunta."},
+  "error_expired": {"message": "Demorou demais. Tente novamente."},
+  "error_refused": {"message": "A chave não foi usada."},
+  "error_bad_request": {"message": "O GrabSHellAgent não aceita o pedido desta página."},
+  "error_changed": {"message": "A página não funciona como esperado. Entre de outra forma."}
+}

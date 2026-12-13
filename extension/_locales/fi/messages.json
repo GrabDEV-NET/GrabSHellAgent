@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Kirjaudu verkkosivustoille GrabSHellAgentin SSH-avaimilla. Yksityinen avain ei koskaan poistu agentista."},
+  "choose": {"message": "Valitse avain GrabSHellAgentista"},
+  "waiting": {"message": "Odotetaan GrabSHellAgentia …"},
+  "confirm_account": { "message": "Allekirjoitettu. Tarkista nimi ja vahvista sivulla tilin luominen." },
+  "file_only": {"message": "Tämä sivu hyväksyy vain yksityisen avaintiedoston. Agentti ei koskaan luovuta sitä, joten sitä ei voi käyttää täällä."},
+  "status_ready": {"message": "Valmis, avaimia: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Avaa kirjautumissivu käyttääksesi agenttia."},
+  "enabled": {"message": "SSH-avaimella kirjautuminen tunnistetaan tällä sivustolla."},
+  "disabled": {"message": "Ei käytössä tällä sivustolla."},
+  "enable": {"message": "Ota käyttöön tällä sivustolla"},
+  "disable": {"message": "Poista käytöstä tällä sivustolla"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 tai uudempi ei ole asennettuna."},
+  "error_no_agent": {"message": "GrabSHellAgent ei ole käynnissä."},
+  "error_old_agent": {"message": "GrabSHellAgent on liian vanha. Päivitä se."},
+  "error_no_keys": {"message": "GrabSHellAgentissa ei ole vielä avaimia."},
+  "error_busy": {"message": "GrabSHellAgent kysyy jo jotain."},
+  "error_expired": {"message": "Se kesti liian kauan. Yritä uudelleen."},
+  "error_refused": {"message": "Avainta ei käytetty."},
+  "error_bad_request": {"message": "GrabSHellAgent ei hyväksy tämän sivun pyyntöä."},
+  "error_changed": {"message": "Sivu ei toimi odotetusti. Kirjaudu toisella tavalla."}
+}

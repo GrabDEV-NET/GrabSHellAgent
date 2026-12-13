@@ -1,0 +1,7 @@
+{
+  "name": "net.grabdev.grabshell",
+  "description": "GrabSHellAgent for logins on web sites",
+  "path": "GrabSHellBridge.exe",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://gbmbjhophcgbipnikccchegkgcifjhak/", "chrome-extension://ckcgiibjlkofamflbpaemojefbckkhoc/"]
+}

@@ -1,0 +1,22 @@
+{
+  "description": {"message": "GrabSHellAgent의 SSH 키로 웹사이트에 로그인합니다. 개인 키는 에이전트를 절대 벗어나지 않습니다."},
+  "choose": {"message": "GrabSHellAgent에서 키 선택"},
+  "waiting": {"message": "GrabSHellAgent 기다리는 중 …"},
+  "confirm_account": { "message": "서명했습니다. 이름을 확인하고 페이지에서 확인을 누르면 계정이 만들어집니다." },
+  "file_only": {"message": "이 페이지는 개인 키 파일만 받습니다. 에이전트는 이를 절대 내주지 않으므로 여기서는 사용할 수 없습니다."},
+  "status_ready": {"message": "준비됨, 키: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "에이전트를 사용하려면 로그인 페이지를 여세요."},
+  "enabled": {"message": "이 사이트에서 SSH 키 로그인을 인식합니다."},
+  "disabled": {"message": "이 사이트에서 사용하지 않습니다."},
+  "enable": {"message": "이 사이트에서 사용"},
+  "disable": {"message": "이 사이트에서 사용 안 함"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 이상이 설치되어 있지 않습니다."},
+  "error_no_agent": {"message": "GrabSHellAgent가 실행 중이 아닙니다."},
+  "error_old_agent": {"message": "GrabSHellAgent가 너무 오래되었습니다. 업데이트하세요."},
+  "error_no_keys": {"message": "GrabSHellAgent에 아직 키가 없습니다."},
+  "error_busy": {"message": "GrabSHellAgent가 이미 질문하고 있습니다."},
+  "error_expired": {"message": "시간이 너무 오래 걸렸습니다. 다시 시도하세요."},
+  "error_refused": {"message": "키가 사용되지 않았습니다."},
+  "error_bad_request": {"message": "GrabSHellAgent가 이 페이지의 요청을 받아들이지 않습니다."},
+  "error_changed": {"message": "페이지가 예상대로 작동하지 않습니다. 다른 방법으로 로그인하세요."}
+}

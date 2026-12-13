@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <Version>0.1.15</Version>
+    <Product>GrabSHell</Product>
+    <Copyright>© 2026 GrabDEV David Moes &amp; Gerard Grommek GbR</Copyright>
+    <Company>GrabDEV.NET</Company>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- An environment variable of the user must not load code into the window with administrator rights. -->
+    <StartupHookSupport>false</StartupHookSupport>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+</Project>

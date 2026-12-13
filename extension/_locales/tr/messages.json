@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Web sitelerinde GrabSHellAgent’taki SSH anahtarlarıyla oturum açın. Özel anahtar aracıdan asla çıkmaz."},
+  "choose": {"message": "GrabSHellAgent’tan anahtar seç"},
+  "waiting": {"message": "GrabSHellAgent bekleniyor …"},
+  "confirm_account": { "message": "İmzalandı. Hesabı oluşturmak için adı kontrol edip sayfada onaylayın." },
+  "file_only": {"message": "Bu sayfa yalnızca özel anahtar dosyasını kabul ediyor. Aracı bunu asla vermez, bu yüzden burada kullanılamaz."},
+  "status_ready": {"message": "Hazır, anahtar: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Aracıyı kullanmak için bir oturum açma sayfası açın."},
+  "enabled": {"message": "Bu sitede SSH anahtarıyla oturum açma tanınır."},
+  "disabled": {"message": "Bu sitede etkin değil."},
+  "enable": {"message": "Bu sitede etkinleştir"},
+  "disable": {"message": "Bu sitede devre dışı bırak"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 veya daha yenisi yüklü değil."},
+  "error_no_agent": {"message": "GrabSHellAgent çalışmıyor."},
+  "error_old_agent": {"message": "GrabSHellAgent çok eski. Lütfen güncelleyin."},
+  "error_no_keys": {"message": "GrabSHellAgent’ta henüz anahtar yok."},
+  "error_busy": {"message": "GrabSHellAgent zaten bir soru soruyor."},
+  "error_expired": {"message": "Çok uzun sürdü. Yeniden deneyin."},
+  "error_refused": {"message": "Anahtar kullanılmadı."},
+  "error_bad_request": {"message": "GrabSHellAgent bu sayfanın isteğini kabul etmiyor."},
+  "error_changed": {"message": "Sayfa beklendiği gibi çalışmıyor. Başka bir yolla oturum açın."}
+}

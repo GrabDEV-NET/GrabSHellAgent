@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Autentifică-te pe site-uri cu cheile SSH din GrabSHellAgent. Cheia privată nu părăsește niciodată agentul."},
+  "choose": {"message": "Alege cheia din GrabSHellAgent"},
+  "waiting": {"message": "Se așteaptă GrabSHellAgent …"},
+  "confirm_account": { "message": "Semnat. Verifică numele și confirmă pe pagină pentru a crea contul." },
+  "file_only": {"message": "Această pagină acceptă doar fișierul cheii private. Agentul nu îl predă niciodată, deci nu poate fi folosit aici."},
+  "status_ready": {"message": "Gata, chei: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Deschide o pagină de autentificare pentru a folosi agentul."},
+  "enabled": {"message": "Autentificările cu cheie SSH sunt recunoscute pe acest site."},
+  "disabled": {"message": "Neactivat pe acest site."},
+  "enable": {"message": "Activează pe acest site"},
+  "disable": {"message": "Dezactivează pe acest site"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 sau mai nou nu este instalat."},
+  "error_no_agent": {"message": "GrabSHellAgent nu rulează."},
+  "error_old_agent": {"message": "GrabSHellAgent este prea vechi. Actualizează-l."},
+  "error_no_keys": {"message": "GrabSHellAgent nu are încă chei."},
+  "error_busy": {"message": "GrabSHellAgent pune deja o întrebare."},
+  "error_expired": {"message": "A durat prea mult. Încearcă din nou."},
+  "error_refused": {"message": "Cheia nu a fost folosită."},
+  "error_bad_request": {"message": "GrabSHellAgent nu acceptă cererea acestei pagini."},
+  "error_changed": {"message": "Pagina nu funcționează conform așteptărilor. Autentifică-te altfel."}
+}

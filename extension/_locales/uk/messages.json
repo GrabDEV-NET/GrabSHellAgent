@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Входьте на сайти з SSH-ключами з GrabSHellAgent. Закритий ключ ніколи не залишає агент."},
+  "choose": {"message": "Вибрати ключ із GrabSHellAgent"},
+  "waiting": {"message": "Очікування GrabSHellAgent …"},
+  "confirm_account": { "message": "Підписано. Перевірте ім’я та підтвердьте на сторінці створення облікового запису." },
+  "file_only": {"message": "Ця сторінка приймає лише файл закритого ключа. Агент ніколи його не видає, тому тут він не підходить."},
+  "status_ready": {"message": "Готово, ключів: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Відкрийте сторінку входу, щоб використати агент."},
+  "enabled": {"message": "Вхід із SSH-ключем на цьому сайті розпізнається."},
+  "disabled": {"message": "На цьому сайті не ввімкнено."},
+  "enable": {"message": "Увімкнути на цьому сайті"},
+  "disable": {"message": "Вимкнути на цьому сайті"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 або новіший не встановлено."},
+  "error_no_agent": {"message": "GrabSHellAgent не запущено."},
+  "error_old_agent": {"message": "GrabSHellAgent застарів. Оновіть його."},
+  "error_no_keys": {"message": "У GrabSHellAgent ще немає ключів."},
+  "error_busy": {"message": "GrabSHellAgent уже ставить запитання."},
+  "error_expired": {"message": "Минуло забагато часу. Спробуйте ще раз."},
+  "error_refused": {"message": "Ключ не було використано."},
+  "error_bad_request": {"message": "GrabSHellAgent не приймає запит цієї сторінки."},
+  "error_changed": {"message": "Сторінка працює не так, як очікувалося. Увійдіть іншим способом."}
+}

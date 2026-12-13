@@ -1,0 +1,64 @@
+<Window x:Class="GrabSHell.Agent.AgentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:a="clr-namespace:GrabSHell.App"
+        Title="GrabSHellAgent" Icon="/Assets/agent.ico" Width="1540" Height="460" MinWidth="620" MinHeight="340" WindowStartupLocation="CenterScreen">
+  <DockPanel Margin="18">
+    <DockPanel DockPanel.Dock="Bottom" Margin="0,12,0,0">
+      <Button x:Name="VersionButton" DockPanel.Dock="Right" Margin="14,0,0,0" Padding="8,3" ToolTip="{a:T about}" Click="OnAbout" />
+      <TextBlock x:Name="StatusText" DockPanel.Dock="Right" VerticalAlignment="Center" Opacity="0.8" />
+      <CheckBox x:Name="AutostartBox" Content="{a:T autostart}" Click="OnAutostart" />
+      <TextBlock Margin="24,0,8,0" VerticalAlignment="Center" Text="{a:T update_auto}" />
+      <ComboBox x:Name="UpdateBox" Width="150" HorizontalAlignment="Left" DisplayMemberPath="Value" SelectedValuePath="Key" AutomationProperties.Name="{a:T update_auto}" />
+    </DockPanel>
+    <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,10">
+      <Button x:Name="AddButton" Margin="0,0,8,0" Content="{a:T add_key}" Click="OnAdd" />
+      <Button x:Name="CopyButton" Margin="0,0,8,0" Content="{a:T copy_public_key}" Click="OnCopy" />
+      <Button x:Name="LockButton" Margin="0,0,8,0" Content="{a:T lock_now}" Click="OnLock" />
+      <Button x:Name="RemoveButton" Margin="0,0,8,0" Content="{a:T remove}" Click="OnRemove" />
+      <Button x:Name="UpButton" Margin="0,0,4,0" Padding="10,5" Content="&#xE70E;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Tag="-1" Click="OnMove"
+              ToolTip="{a:T key_up}" AutomationProperties.Name="{a:T key_up}" />
+      <Button x:Name="DownButton" Margin="0,0,8,0" Padding="10,5" Content="&#xE70D;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Tag="1" Click="OnMove"
+              ToolTip="{a:T key_down}" AutomationProperties.Name="{a:T key_down}" />
+      <Button Content="{a:T web_sites}" Click="OnSites" />
+    </WrapPanel>
+    <ListView x:Name="List" SelectionChanged="OnSelect" PreviewKeyDown="OnListKey" ToolTip="{a:T key_order_hint}" ToolTipService.InitialShowDelay="1500">
+      <ListView.View>
+        <GridView>
+          <GridViewColumn Header="#" Width="44" DisplayMemberBinding="{Binding Position}" />
+          <GridViewColumn Header="{a:T name}" Width="150" DisplayMemberBinding="{Binding Key.Name}" />
+          <GridViewColumn Header="{a:T key_type}" Width="120" DisplayMemberBinding="{Binding Key.Type}" />
+          <GridViewColumn Header="{a:T fingerprint}" Width="390" DisplayMemberBinding="{Binding Key.Fingerprint}" />
+          <GridViewColumn Header="{a:T key_state}" Width="160" DisplayMemberBinding="{Binding State}" />
+          <GridViewColumn Header="{a:T passphrase_keep}" Width="220">
+            <GridViewColumn.CellTemplate>
+              <DataTemplate>
+                <ComboBox x:Name="Box" Width="200" ItemsSource="{Binding Retentions}" SelectedValuePath="Key" DisplayMemberPath="Value" ToolTip="{a:T keep_hint}"
+                          SelectedValue="{Binding Key.Retention, Mode=OneWay}" SelectionChanged="OnRetention" AutomationProperties.Name="{a:T passphrase_keep}" />
+                <DataTemplate.Triggers>
+                  <DataTrigger Binding="{Binding Protected}" Value="False"><Setter TargetName="Box" Property="Visibility" Value="Collapsed" /></DataTrigger>
+                </DataTemplate.Triggers>
+              </DataTemplate>
+            </GridViewColumn.CellTemplate>
+          </GridViewColumn>
+          <GridViewColumn Header="{a:T key_confirm}" Width="225">
+            <GridViewColumn.CellTemplate>
+              <DataTemplate>
+                <CheckBox IsChecked="{Binding Key.Confirm, Mode=OneWay}" Checked="OnConfirm" Unchecked="OnConfirm" MinWidth="0" AutomationProperties.Name="{a:T key_confirm}" />
+              </DataTemplate>
+            </GridViewColumn.CellTemplate>
+          </GridViewColumn>
+          <GridViewColumn Header="{a:T forward_released}" Width="225">
+            <GridViewColumn.CellTemplate>
+              <DataTemplate>
+                <CheckBox IsChecked="{Binding Key.Released, Mode=OneWay}" Checked="OnReleased" Unchecked="OnReleased" MinWidth="0" AutomationProperties.Name="{a:T forward_released}" ToolTipService.ShowDuration="30000">
+                  <CheckBox.ToolTip><TextBlock Text="{a:T forward_released_hint}" TextWrapping="Wrap" MaxWidth="420" /></CheckBox.ToolTip>
+                </CheckBox>
+              </DataTemplate>
+            </GridViewColumn.CellTemplate>
+          </GridViewColumn>
+        </GridView>
+      </ListView.View>
+    </ListView>
+  </DockPanel>
+</Window>

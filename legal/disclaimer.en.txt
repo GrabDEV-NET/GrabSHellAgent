@@ -1,0 +1,35 @@
+DISCLAIMER
+As of: December 2026
+This translation is for information only. The German version is binding.
+
+1. Use at your own responsibility
+GrabSHell executes the user's input on remote and local systems. Commands, file transfers, deletions and configuration changes take effect immediately and often cannot be undone. The user decides which actions to perform and checks them beforehand.
+
+2. Incorrect input and operation
+The Provider is not liable for damage caused by the user, in particular through
+– incorrect, incomplete or accidental input and pasted text,
+– commands on the wrong system or with excessive rights,
+– confirming unknown or changed host keys without checking them,
+– overwriting or deleting files,
+– passing on passwords, keys or team files,
+– access to systems without the required authorization.
+
+3. Third-party systems and services
+The Provider has no influence on servers, networks, operating systems, WSL distributions and programs of third parties and does not guarantee their availability, security or content.
+
+4. Installation and repair of WSL
+At the user's request, the repair changes Windows settings and can stop running distributions. Open work must be saved and important data backed up beforehand. No particular success of the repair is promised.
+
+5. Backups
+The user is responsible for regular backups appropriate to their risk.
+
+6. Critical areas of use
+The software is not intended for environments in which a failure can directly lead to personal injury or severe damage to property or the environment.
+
+7. Provided free of charge
+The software and all licenses are provided free of charge, as they are. The Provider is therefore liable only for intent and gross negligence (section 521 of the German Civil Code, BGB) and for defects only if it fraudulently concealed them (section 524 BGB).
+
+8. Limits of this disclaimer
+Liability for injury to life, body or health, liability under the German Product Liability Act and any other liability that cannot be excluded by law remain unaffected.
+
+Provider: GrabDEV David Moes & Gerard Grommek GbR, addresses in the imprint: https://grabdev.net/imprint

@@ -1,0 +1,60 @@
+NUTZUNGSBEDINGUNGEN FÜR GRABSHELL, GRABSHELLAGENT UND GRABKEYGEN
+Stand: Dezember 2026
+
+1. Anbieter und Gegenstand
+(1) Diese Bedingungen regeln die Nutzung der Programme GrabSHell, GrabSHellAgent und GrabKEYgen sowie der Browsererweiterung GrabSHellAgent („Software“).
+(2) Anbieter ist die GrabDEV David Moes & Gerard Grommek GbR, eine Gesellschaft bürgerlichen Rechts nach deutschem Recht. Anschriften und Kontakt stehen im Impressum: https://grabdev.net/impressum. E-Mail: info@grabdev.net.
+(3) GrabDEV ist ein privates, nicht-kommerzielles Projekt. Die Software und alle Lizenzen sind kostenlos; der Anbieter verkauft nichts und nimmt kein Geld.
+
+2. Editionen
+(1) Free: private Nutzung mit bis zu 5 gleichzeitigen Verbindungen, ohne Lizenzschlüssel.
+(2) Personal: private Nutzung durch eine Person ohne Begrenzung der Verbindungen.
+(3) Business-Test: einmalige Erprobung im Unternehmen für 30 Tage mit allen Funktionen. Danach ist für die geschäftliche Nutzung eine Business- oder Business-PRO-Lizenz erforderlich.
+(4) Business: geschäftliche Nutzung ohne Begrenzung der Verbindungen, ohne Team-Funktionen.
+(5) Business PRO: wie Business, einschließlich der Team-Funktionen.
+(6) Founders Edition: private und geschäftliche Nutzung mit allen Funktionen, ohne Begrenzung von Laufzeit, Verbindungen und Plätzen, für den Lizenznehmer, auf den sie ausgestellt ist.
+(7) Geschäftlich ist jede Nutzung im Rahmen einer gewerblichen, selbständigen, beruflichen oder behördlichen Tätigkeit.
+(8) GrabSHellAgent, GrabKEYgen und die Browsererweiterung sind als eigenständige Programme kostenlos für die private und die geschäftliche Nutzung, ohne Lizenzschlüssel. Die Absätze 1 bis 6 gelten für sie nicht.
+
+3. Lizenzen
+(1) Lizenzschlüssel vergibt der Anbieter auf Anfrage kostenlos, über das Portal https://portal.grabdev.net oder per E-Mail. Ein Anspruch auf eine Lizenz besteht nicht.
+(2) Edition, Lizenznehmer, Anzahl der Plätze und gegebenenfalls die Laufzeit stehen im Lizenzschlüssel und sind in der Software einsehbar. Eine befristete Lizenz endet mit dem genannten Tag; danach gilt wieder die Edition Free.
+(3) Für Konto und Lizenzen aus dem Portal gelten ergänzend dessen Nutzungsbedingungen: https://grabdev.net/nutzungsbedingungen.
+
+4. Nutzungsrecht
+(1) Der Anbieter räumt dem Nutzer ein einfaches, nicht ausschließliches und nicht übertragbares Recht ein, die Software im Umfang der jeweiligen Edition zu nutzen.
+(2) Außer bei der Founders Edition darf je Platz eine natürliche Person die Software nutzen, auch auf mehreren eigenen Geräten.
+(3) Sicherungskopien sind im erforderlichen Umfang erlaubt.
+(4) Alle übrigen Rechte an der Software bleiben beim Anbieter. Urheber sind David Moes und Gerard Grommek.
+(5) Den Quellcode von GrabSHellAgent, GrabKEYgen und der Browsererweiterung stellt der Anbieter zusätzlich unter der Apache License 2.0 bereit (Bezug über https://grabdev.net). Für diese Programme gelten die Rechte aus dieser Lizenz; sie gehen den Absätzen 1 bis 3 sowie Nummer 5 Absatz 2 und 3 vor. Die Namen GrabDEV, GrabSHell, GrabSHellAgent und GrabKEYgen und die Logos erfasst die Lizenz nicht; geänderte Fassungen müssen anders heißen.
+
+5. Beschränkungen
+(1) Lizenzschlüssel sind persönlich. Sie dürfen nicht weitergegeben, verkauft oder veröffentlicht werden; technische Lizenzprüfungen dürfen nicht umgangen werden.
+(2) Vermietung, Verkauf, Unterlizenzierung und das Entfernen von Urheberrechtsvermerken sind nicht gestattet.
+(3) Bearbeitung und Dekompilierung sind nur zulässig, soweit zwingendes Recht sie erlaubt.
+(4) Rechte an Komponenten Dritter richten sich nach deren Lizenzen (siehe „Drittanbieter-Lizenzen“). Sie gehen diesen Bedingungen für die jeweilige Komponente vor.
+
+6. Pflichten des Nutzers
+(1) Der Nutzer greift nur auf Systeme zu, für die er berechtigt ist, und beachtet die geltenden Gesetze, auch zur Ausfuhr von Verschlüsselungstechnik.
+(2) Der Nutzer prüft Befehle, Ziele und übertragene Dateien vor der Ausführung und bestätigt Host-Keys nur nach Abgleich des Fingerabdrucks.
+(3) Der Nutzer sichert seine Daten regelmäßig und vor Eingriffen in Systeme, insbesondere vor der Reparatur von WSL.
+(4) Der Nutzer schützt Zugangsdaten, private Schlüssel, Team-Dateien und Lizenzschlüssel vor dem Zugriff Unbefugter.
+
+7. Datenschutz
+Sitzungen, Zugangsdaten, Schlüssel und Einstellungen bleiben auf dem Gerät des Nutzers; die Software übermittelt dem Anbieter keine Nutzungsdaten. Einzelheiten, auch zur Suche nach Updates, enthalten der Abschnitt „Datenschutz“ und die Datenschutzerklärung: https://grabdev.net/datenschutz.
+
+8. Updates
+Die Software sucht nur nach Updates, solange der Nutzer dies nicht abgeschaltet hat, und installiert sie nie ohne seine Bestätigung.
+
+9. Haftung und Mängel
+Da die Software und alle Lizenzen unentgeltlich überlassen werden, gilt der Abschnitt „Haftungsausschluss“.
+
+10. Beendigung
+(1) Der Nutzer kann die Nutzung jederzeit beenden, indem er die Software deinstalliert.
+(2) Bei schwerwiegender Verletzung dieser Bedingungen, insbesondere nach Ziffer 5, kann der Anbieter das Nutzungsrecht und die betroffene Lizenz beenden.
+(3) Der Anbieter kann die Weiterentwicklung und den Update-Dienst jederzeit einstellen. Installierte Versionen und ausgestellte Lizenzen bleiben so nutzbar, wie es in ihnen steht.
+
+11. Schlussbestimmungen
+(1) Es gilt deutsches Recht. Ist der Nutzer Verbraucher, bleiben die zwingenden Verbraucherschutzvorschriften des Staates unberührt, in dem er seinen gewöhnlichen Aufenthalt hat.
+(2) Ist eine Bestimmung unwirksam, bleiben die übrigen Bestimmungen wirksam.
+(3) Maßgeblich ist die deutsche Fassung. Übersetzungen dienen der Information.

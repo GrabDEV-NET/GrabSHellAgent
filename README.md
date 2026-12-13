@@ -15,10 +15,6 @@ Downloads (signed builds), documentation and support: https://grabdev.net/ · ht
 Browser extension: for Firefox the GrabSHellAgent setup offers the version signed by Mozilla; for Chrome and Edge it is in
 the [Chrome Web Store](https://chromewebstore.google.com/detail/grabshellagent/gbmbjhophcgbipnikccchegkgcifjhak).
 
-> [!NOTE]
-> The source code is published here with the next release. Until then, the signed programs are available at
-> https://grabdev.net/ and the documentation is in the [wiki](https://github.com/GrabDEV-NET/GrabSHellAgent/wiki).
-
 ## Layout
 
 | Path | Content |

@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Logg inn på nettsteder med SSH-nøklene i GrabSHellAgent. Den private nøkkelen forlater aldri agenten."},
+  "choose": {"message": "Velg nøkkel fra GrabSHellAgent"},
+  "waiting": {"message": "Venter på GrabSHellAgent …"},
+  "confirm_account": { "message": "Signert. Kontroller navnet og bekreft på siden for å opprette kontoen." },
+  "file_only": {"message": "Denne siden godtar bare den private nøkkelfilen. Agenten gir den aldri fra seg og kan derfor ikke brukes her."},
+  "status_ready": {"message": "Klar, nøkler: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Åpne en innloggingsside for å bruke agenten."},
+  "enabled": {"message": "Innlogging med SSH-nøkkel gjenkjennes på dette nettstedet."},
+  "disabled": {"message": "Ikke aktivert på dette nettstedet."},
+  "enable": {"message": "Aktiver på dette nettstedet"},
+  "disable": {"message": "Deaktiver på dette nettstedet"},
+  "error_no_host": {"message": "GrabSHell 0.1.11 eller nyere er ikke installert."},
+  "error_no_agent": {"message": "GrabSHellAgent kjører ikke."},
+  "error_old_agent": {"message": "GrabSHellAgent er for gammel. Oppdater den."},
+  "error_no_keys": {"message": "GrabSHellAgent har ingen nøkler ennå."},
+  "error_busy": {"message": "GrabSHellAgent stiller allerede et spørsmål."},
+  "error_expired": {"message": "Det tok for lang tid. Prøv igjen."},
+  "error_refused": {"message": "Nøkkelen ble ikke brukt."},
+  "error_bad_request": {"message": "GrabSHellAgent godtar ikke forespørselen fra denne siden."},
+  "error_changed": {"message": "Siden fungerer ikke som forventet. Logg inn på en annen måte."}
+}

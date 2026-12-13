@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Keys/GrabSHell.Keys.csproj" />
+    <Project Path="src/Agent/GrabSHell.Agent.csproj" />
+    <Project Path="src/KeyGen/GrabSHell.KeyGen.csproj" />
+    <Project Path="src/Bridge/GrabSHell.Bridge.csproj" />
+  </Folder>
+</Solution>

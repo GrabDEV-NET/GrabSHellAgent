@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>GrabKEYgen</AssemblyName>
+    <RootNamespace>GrabSHell.KeyGen</RootNamespace>
+    <ApplicationManifest>..\App\app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\keygen.ico</ApplicationIcon>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Keys\GrabSHell.Keys.csproj" />
+    <Compile Include="..\Shared\*.cs" />
+    <EmbeddedResource Include="..\..\legal\*.txt" LogicalName="legal/%(Filename).txt" WithCulture="false" />
+    <Resource Include="Assets\keygen.ico" />
+  </ItemGroup>
+</Project>

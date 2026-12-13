@@ -1,0 +1,21 @@
+<Window x:Class="GrabSHell.Agent.PassphraseDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:a="clr-namespace:GrabSHell.App"
+        Title="{a:T add_key}" Icon="/Assets/agent.ico" Width="460" SizeToContent="Height" ResizeMode="NoResize" WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+  <StackPanel Margin="22">
+    <TextBlock x:Name="KeyText" FontWeight="SemiBold" TextWrapping="Wrap" />
+    <TextBlock x:Name="FingerprintText" Margin="0,6,0,0" FontSize="12" Opacity="0.8" TextWrapping="Wrap" Visibility="Collapsed" />
+    <Label Padding="0,12,0,4" Content="{a:T passphrase_label}" Target="{Binding ElementName=PassphraseBox}" />
+    <PasswordBox x:Name="PassphraseBox" />
+    <Label Padding="0,12,0,4" Content="{a:T passphrase_keep}" Target="{Binding ElementName=RetentionBox}" />
+    <ComboBox x:Name="RetentionBox" HorizontalAlignment="Stretch" SelectedValuePath="Key" DisplayMemberPath="Value" />
+    <TextBlock Margin="0,6,0,0" FontSize="12" Opacity="0.8" Text="{a:T keep_hint}" TextWrapping="Wrap" />
+    <CheckBox x:Name="ConfirmBox" Margin="0,10,0,0" Content="{a:T key_confirm}" />
+    <TextBlock x:Name="ErrorText" Margin="0,8,0,0" Foreground="#E5484D" TextWrapping="Wrap" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+      <Button x:Name="CancelButton" IsCancel="True" Margin="0,0,8,0" Content="{a:T cancel}" Click="OnCancel" />
+      <Button x:Name="OkButton" IsDefault="True" Style="{DynamicResource AccentButtonStyle}" MinWidth="90" Content="{a:T add_key}" Click="OnOk" />
+    </StackPanel>
+  </StackPanel>
+</Window>

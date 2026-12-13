@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "GrabSHellAgent",
+  "description": "__MSG_description__",
+  "version": "0.1.15",
+  "author": "GrabDEV.NET",
+  "default_locale": "en",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "64": "icons/64.png", "128": "icons/128.png" },
+  "action": {
+    "default_title": "GrabSHellAgent",
+    "default_popup": "popup.html",
+    "default_area": "navbar",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "64": "icons/64.png" }
+  },
+  "background": { "scripts": ["background.js"], "service_worker": "background.js" },
+  "permissions": ["nativeMessaging", "activeTab", "scripting"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"],
+  "minimum_chrome_version": "130",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAq5+WN68To+2shF9B7Lm77ToshfrAjhkJiRpnzTBto9v095zQdMEpggxt0+GXYbJMg1jQxt9GNTKZBwU/Q2Ppk4vzboEO0+zfdYygX7SUqIHhyAXh8UBlo+02DhgvwdGA2L05EUbmOT3Agp3oNmc5rX2FpmPUaxec/QNGn+sKH5vyP8FhcDh7FPRlWJy4nFWKmXk86eTxmtMXbGld58jdJ2uYvAU8n3IGapq+WgDmscYq80McfRhSM0SrMoUo9mvkQYtwVq7R018TtIXZOtvYzK+r/T52yMsb+TnUXV+FmsTVMk5sI8JJ0rpERH8jeyjnEltC8aciVWeTc8Pl4L7fEQIDAQAB",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "grabshell@grablabs.net",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}

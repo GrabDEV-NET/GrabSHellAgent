@@ -1,0 +1,29 @@
+PRIVACY IN GRABSHELL, GRABSHELLAGENT AND GRABKEYGEN
+As of: December 2026
+This translation is for information only. The German version is binding.
+
+These notes explain which data the programs process. They complement the GrabDEV privacy policy, which also covers the website, the portal and the update service: https://grabdev.net/privacy
+
+1. Controller
+GrabDEV David Moes & Gerard Grommek GbR, addresses in the imprint: https://grabdev.net/imprint. E-mail: info@grabdev.net.
+
+2. Principle: everything stays on your PC
+The programs store sessions, folders, credentials, keys, known host keys, the clipboard list, settings, license and trial period only on your PC, in the folder %APPDATA%\GrabSHell. Saved passwords and passphrases are encrypted for your Windows account with the Windows data protection API (DPAPI). The programs have no account with us, send us no usage data, no crash reports and no statistics, and contain no advertising and no third-party services.
+
+3. Connections you set up yourself
+SSH, SFTP, tunnel, database and serial connections go directly from your PC to the target you enter; we are not involved and see nothing of them. You decide what is transferred; the operators of the target systems are responsible for the processing there. Team files and exports are only created when you create them, and only go where you put them.
+
+4. Search for updates
+GrabSHell, GrabSHellAgent and GrabKEYgen can look for a new version at the interval you choose in the settings (daily, weekly, monthly or never). For this they fetch a file from the update service over HTTPS (https://updates.grabdev.net/<program>/latest.json). The request contains no information about you, your PC, your license or the installed version. As with any web page, the server only sees the IP address and the time; the update service is reached through Cloudflare and runs on servers of ETH-Services in Germany, and its logs are deleted after 14 days (details in the privacy policy). The legal basis is Art. 6(1)(f) GDPR; our legitimate interest is to inform you about security and bug fixes. An update is only downloaded from the same server after your confirmation and is checked by size and checksum before it starts. With "never" no request is made.
+
+5. License
+A license key contains the edition, the number of seats, the term if any, and the name of the licensee. It is checked on your PC without a connection to us. Licenses from the portal are covered by the privacy policy of the portal.
+
+6. GrabSHellAgent and the browser extension
+The agent keeps your keys on your PC only; private keys never leave it. The browser extension is only active on pages you allow. When you click its button there, it passes the address of the page and the text to be signed to the agent; the page receives your public key and the signature. The extension sends nothing to us or to third parties. Which pages you have allowed is stored only by your browser and the agent.
+
+7. Deletion
+Uninstalling removes the programs. Your data in the folder %APPDATA%\GrabSHell is kept for a later installation; you can delete the folder yourself at any time.
+
+8. Your rights
+You have the right of access, rectification, erasure, restriction of processing, data portability and to object to processing based on Art. 6(1)(f) GDPR, as well as the right to lodge a complaint with a data protection supervisory authority. Write to us at info@grabdev.net.

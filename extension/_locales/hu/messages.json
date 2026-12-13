@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Jelentkezzen be webhelyekre a GrabSHellAgent SSH-kulcsaival. A privát kulcs soha nem hagyja el az ügynököt."},
+  "choose": {"message": "Kulcs választása a GrabSHellAgentből"},
+  "waiting": {"message": "Várakozás a GrabSHellAgentre …"},
+  "confirm_account": { "message": "Aláírva. Ellenőrizd a nevet, és erősítsd meg az oldalon a fiók létrehozását." },
+  "file_only": {"message": "Ez az oldal csak a privát kulcsfájlt fogadja el. Az ügynök ezt soha nem adja ki, ezért itt nem használható."},
+  "status_ready": {"message": "Kész, kulcsok: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Nyisson meg egy bejelentkezési oldalt az ügynök használatához."},
+  "enabled": {"message": "Az SSH-kulcsos bejelentkezések ezen a webhelyen felismerhetők."},
+  "disabled": {"message": "Ezen a webhelyen nincs engedélyezve."},
+  "enable": {"message": "Engedélyezés ezen a webhelyen"},
+  "disable": {"message": "Letiltás ezen a webhelyen"},
+  "error_no_host": {"message": "A GrabSHell 0.1.11 vagy újabb nincs telepítve."},
+  "error_no_agent": {"message": "A GrabSHellAgent nem fut."},
+  "error_old_agent": {"message": "A GrabSHellAgent túl régi. Frissítse."},
+  "error_no_keys": {"message": "A GrabSHellAgentben még nincs kulcs."},
+  "error_busy": {"message": "A GrabSHellAgent már kérdez."},
+  "error_expired": {"message": "Túl sokáig tartott. Próbálja újra."},
+  "error_refused": {"message": "A kulcs nem lett használva."},
+  "error_bad_request": {"message": "A GrabSHellAgent nem fogadja el az oldal kérését."},
+  "error_changed": {"message": "Az oldal nem a várt módon működik. Jelentkezzen be más módon."}
+}

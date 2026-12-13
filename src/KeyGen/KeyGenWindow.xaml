@@ -1,0 +1,84 @@
+<Window x:Class="GrabSHell.KeyGen.KeyGenWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:a="clr-namespace:GrabSHell.App"
+        xmlns:k="clr-namespace:GrabSHell.KeyGen"
+        Title="GrabKEYgen" Icon="/Assets/keygen.ico" Width="740" SizeToContent="Height" ResizeMode="CanMinimize" WindowStartupLocation="CenterScreen"
+        MaxHeight="{Binding Source={x:Static SystemParameters.WorkArea}, Path=Height, Mode=OneWay}">
+  <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+    <StackPanel Margin="22,14,22,20">
+      <StackPanel.Resources>
+        <Style TargetType="Label"><Setter Property="Foreground" Value="{DynamicResource TextFillColorPrimaryBrush}" /><Setter Property="Padding" Value="0,0,0,4" /></Style>
+        <Style x:Key="Card" TargetType="Border">
+          <Setter Property="Background" Value="{DynamicResource CardBackgroundFillColorDefaultBrush}" />
+          <Setter Property="BorderBrush" Value="{DynamicResource CardStrokeColorDefaultBrush}" />
+          <Setter Property="BorderThickness" Value="1" /><Setter Property="CornerRadius" Value="8" />
+          <Setter Property="Padding" Value="16,12,16,16" /><Setter Property="Margin" Value="0,12,0,0" />
+        </Style>
+      </StackPanel.Resources>
+      <DockPanel>
+        <Button x:Name="VersionButton" DockPanel.Dock="Right" VerticalAlignment="Center" Padding="8,3" ToolTip="{a:T about}" Click="OnAbout" />
+        <Image x:Name="Logo" Width="44" Height="44" Margin="0,0,14,0" RenderOptions.BitmapScalingMode="HighQuality" />
+        <TextBlock Text="GrabKEYgen" FontSize="22" FontWeight="SemiBold" VerticalAlignment="Center" />
+      </DockPanel>
+      <a:Glow IsLine="True" Height="9" Margin="0,8,0,0" />
+
+      <Border Style="{StaticResource Card}" Margin="0,8,0,0">
+        <StackPanel>
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="160" /><ColumnDefinition Width="12" /><ColumnDefinition /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+              <Label Content="{a:T key_type}" Target="{Binding ElementName=KindBox}" />
+              <ComboBox x:Name="KindBox" HorizontalAlignment="Stretch" DisplayMemberPath="Name" />
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+              <Label Content="{a:T comment}" Target="{Binding ElementName=CommentBox}" />
+              <TextBox x:Name="CommentBox" MaxLength="200" />
+            </StackPanel>
+            <Button x:Name="GenerateButton" Grid.Column="3" Margin="12,0,0,0" VerticalAlignment="Bottom" IsDefault="True" Style="{DynamicResource AccentButtonStyle}" Content="{a:T generate}" Click="OnGenerate" />
+            <Button x:Name="OpenButton" Grid.Column="4" Margin="8,0,0,0" VerticalAlignment="Bottom" Content="{a:T open_key}" Click="OnOpen" />
+          </Grid>
+          <k:EntropyField x:Name="Entropy" Height="112" Margin="0,14,0,0" />
+          <ProgressBar x:Name="Busy" Height="3" Margin="0,8,0,0" Visibility="Hidden" />
+        </StackPanel>
+      </Border>
+
+      <Border Style="{StaticResource Card}">
+        <StackPanel>
+          <Label Content="{a:T public_key}" Target="{Binding ElementName=PublicBox}" />
+          <DockPanel>
+            <Button x:Name="CopyButton" DockPanel.Dock="Right" VerticalAlignment="Top" Margin="8,0,0,0" IsEnabled="False" Content="{a:T copy}" ToolTip="{a:T copy_public_key}" Click="OnCopy" />
+            <TextBox x:Name="PublicBox" Height="84" IsReadOnly="True" TextWrapping="Wrap" FontFamily="Cascadia Mono, Consolas" FlowDirection="LeftToRight" VerticalScrollBarVisibility="Auto" />
+          </DockPanel>
+          <Label Margin="0,10,0,0" Content="{a:T fingerprint}" Target="{Binding ElementName=FingerprintBox}" />
+          <TextBox x:Name="FingerprintBox" IsReadOnly="True" FontFamily="Cascadia Mono, Consolas" FlowDirection="LeftToRight" />
+        </StackPanel>
+      </Border>
+
+      <Border Style="{StaticResource Card}">
+        <StackPanel>
+          <Grid>
+            <Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="12" /><ColumnDefinition /></Grid.ColumnDefinitions>
+            <StackPanel>
+              <Label Content="{a:T passphrase_label}" Target="{Binding ElementName=PassphraseBox}" />
+              <PasswordBox x:Name="PassphraseBox" />
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+              <Label Content="{a:T passphrase_repeat}" Target="{Binding ElementName=RepeatBox}" />
+              <PasswordBox x:Name="RepeatBox" />
+            </StackPanel>
+          </Grid>
+          <DockPanel Margin="0,14,0,0">
+            <StackPanel x:Name="SavePanel" DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Top" IsEnabled="False">
+              <Button x:Name="SavePpkButton" Margin="12,0,8,0" Click="OnSavePpk" />
+              <Button x:Name="SaveOpenSshButton" Click="OnSaveOpenSsh" />
+            </StackPanel>
+            <TextBlock x:Name="MessageText" VerticalAlignment="Center" TextWrapping="Wrap" />
+          </DockPanel>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</Window>

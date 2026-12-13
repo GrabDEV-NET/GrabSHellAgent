@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The open part shared by GrabSHellAgent, GrabKEYgen, the browser bridge and GrabSHell: SSH agent, keys, texts in all
+    languages, update check, settings. Apache-2.0. No UI code, so it can be tested on Linux/WSL as well.
+    Namespaces stay GrabSHell.Core.* so the programs do not change.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>GrabSHell.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="GrabSHell.Core" />
+    <InternalsVisibleTo Include="GrabSHell.Tests" />
+    <!-- One file per language; WithCulture=false keeps them in this assembly instead of satellite DLLs. -->
+    <EmbeddedResource Include="Localization\Languages\*.json" LogicalName="lang/%(Filename)" WithCulture="false" />
+    <PackageReference Include="SSH.NET" Version="2026.0.1" />
+    <PackageReference Include="SshNet.Keygen" Version="2026.0.0" />
+  </ItemGroup>
+</Project>

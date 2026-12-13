@@ -1,0 +1,61 @@
+TERMS OF USE FOR GRABSHELL, GRABSHELLAGENT AND GRABKEYGEN
+As of: December 2026
+This translation is for information only. The German version is binding.
+
+1. Provider and subject
+(1) These terms govern the use of the programs GrabSHell, GrabSHellAgent and GrabKEYgen and of the GrabSHellAgent browser extension ("software").
+(2) The provider is GrabDEV David Moes & Gerard Grommek GbR, a civil-law partnership under German law. Addresses and contact details are in the imprint: https://grabdev.net/imprint. E-mail: info@grabdev.net.
+(3) GrabDEV is a private, non-commercial project. The software and all licenses are free of charge; the provider sells nothing and takes no money.
+
+2. Editions
+(1) Free: private use with up to 5 simultaneous connections, without a license key.
+(2) Personal: private use by one person without a limit on connections.
+(3) Business trial: a one-time trial in a company for 30 days with all features. After that, business use requires a Business or Business PRO license.
+(4) Business: business use without a limit on connections, without the team features.
+(5) Business PRO: like Business, including the team features.
+(6) Founders Edition: private and business use with all features, without limits on term, connections and seats, for the licensee it was issued to.
+(7) Business use is any use in the course of a commercial, self-employed, professional or official activity.
+(8) GrabSHellAgent, GrabKEYgen and the browser extension are free as stand-alone programs for private and business use, without a license key. Paragraphs 1 to 6 do not apply to them.
+
+3. Licenses
+(1) The provider issues license keys free of charge on request, through the portal https://portal.grabdev.net or by e-mail. There is no entitlement to a license.
+(2) Edition, licensee, number of seats and, if any, the term are stated in the license key and can be seen in the software. A time-limited license ends on the stated day; after that the Free edition applies again.
+(3) For accounts and licenses from the portal, its terms of use apply in addition: https://grabdev.net/terms.
+
+4. Right of use
+(1) The provider grants the user a simple, non-exclusive and non-transferable right to use the software within the scope of the respective edition.
+(2) Except for the Founders Edition, one natural person may use the software per seat, also on several of their own devices.
+(3) Backup copies are permitted to the extent necessary.
+(4) All other rights in the software remain with the provider. The authors are David Moes and Gerard Grommek.
+(5) In addition, the provider makes the source code of GrabSHellAgent, GrabKEYgen and the browser extension available under the Apache License 2.0 (available through https://grabdev.net). For these programs, the rights under that license apply; they take precedence over paragraphs 1 to 3 and over section 5 paragraphs 2 and 3. The license does not cover the names GrabDEV, GrabSHell, GrabSHellAgent and GrabKEYgen or the logos; changed versions must use other names.
+
+5. Restrictions
+(1) License keys are personal. They must not be passed on, sold or published, and technical license checks must not be circumvented.
+(2) Renting, selling, sublicensing and removing copyright notices are not permitted.
+(3) Modification and decompilation are only permitted to the extent mandatory law allows them.
+(4) Rights in third-party components are governed by their licenses (see "Third-party licenses"). They take precedence over these terms for the respective component.
+
+6. Obligations of the user
+(1) The user only accesses systems they are authorized to access and observes the applicable laws, including those on the export of encryption technology.
+(2) The user checks commands, targets and transferred files before running them and only confirms host keys after comparing the fingerprint.
+(3) The user backs up their data regularly and before interventions in systems, in particular before repairing WSL.
+(4) The user protects credentials, private keys, team files and license keys from unauthorized access.
+
+7. Data protection
+Sessions, credentials, keys and settings stay on the user's device; the software sends the provider no usage data. Details, including on the search for updates, are in the section "Privacy" and in the privacy policy: https://grabdev.net/privacy.
+
+8. Updates
+The software only looks for updates as long as the user has not switched this off, and never installs them without the user's confirmation.
+
+9. Liability and defects
+Since the software and all licenses are provided free of charge, the section "Disclaimer" applies.
+
+10. Termination
+(1) The user can stop using the software at any time by uninstalling it.
+(2) In the event of a serious breach of these terms, in particular of section 5, the provider may end the right of use and the license concerned.
+(3) The provider may stop the development and the update service at any time. Installed versions and issued licenses remain usable as stated in them.
+
+11. Final provisions
+(1) German law applies. If the user is a consumer, the mandatory consumer protection provisions of the country of their habitual residence remain unaffected.
+(2) If a provision is invalid, the remaining provisions remain valid.
+(3) The German version is authoritative. Translations are for information.

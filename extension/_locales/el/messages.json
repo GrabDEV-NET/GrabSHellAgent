@@ -1,0 +1,22 @@
+{
+  "description": {"message": "Συνδεθείτε σε ιστότοπους με τα κλειδιά SSH του GrabSHellAgent. Το ιδιωτικό κλειδί δεν φεύγει ποτέ από τον agent."},
+  "choose": {"message": "Επιλογή κλειδιού από το GrabSHellAgent"},
+  "waiting": {"message": "Αναμονή για το GrabSHellAgent …"},
+  "confirm_account": { "message": "Υπογράφηκε. Ελέγξτε το όνομα και επιβεβαιώστε στη σελίδα για να δημιουργηθεί ο λογαριασμός." },
+  "file_only": {"message": "Αυτή η σελίδα δέχεται μόνο το αρχείο ιδιωτικού κλειδιού. Ο agent δεν το δίνει ποτέ, οπότε δεν μπορεί να χρησιμοποιηθεί εδώ."},
+  "status_ready": {"message": "Έτοιμο, κλειδιά: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "Ανοίξτε μια σελίδα σύνδεσης για να χρησιμοποιήσετε τον agent."},
+  "enabled": {"message": "Οι συνδέσεις με κλειδί SSH αναγνωρίζονται σε αυτόν τον ιστότοπο."},
+  "disabled": {"message": "Δεν είναι ενεργό σε αυτόν τον ιστότοπο."},
+  "enable": {"message": "Ενεργοποίηση σε αυτόν τον ιστότοπο"},
+  "disable": {"message": "Απενεργοποίηση σε αυτόν τον ιστότοπο"},
+  "error_no_host": {"message": "Το GrabSHell 0.1.11 ή νεότερο δεν είναι εγκατεστημένο."},
+  "error_no_agent": {"message": "Το GrabSHellAgent δεν εκτελείται."},
+  "error_old_agent": {"message": "Το GrabSHellAgent είναι πολύ παλιό. Ενημερώστε το."},
+  "error_no_keys": {"message": "Το GrabSHellAgent δεν έχει ακόμη κλειδιά."},
+  "error_busy": {"message": "Το GrabSHellAgent κάνει ήδη μια ερώτηση."},
+  "error_expired": {"message": "Πήρε πολύ χρόνο. Δοκιμάστε ξανά."},
+  "error_refused": {"message": "Το κλειδί δεν χρησιμοποιήθηκε."},
+  "error_bad_request": {"message": "Το GrabSHellAgent δεν δέχεται το αίτημα αυτής της σελίδας."},
+  "error_changed": {"message": "Η σελίδα δεν λειτουργεί όπως αναμενόταν. Συνδεθείτε με άλλον τρόπο."}
+}

@@ -1,0 +1,34 @@
+HAFTUNGSAUSSCHLUSS
+Stand: Dezember 2026
+
+1. Eigenverantwortliche Nutzung
+GrabSHell führt Eingaben des Nutzers auf entfernten und lokalen Systemen aus. Befehle, Dateiübertragungen, Löschvorgänge und Änderungen an der Konfiguration wirken unmittelbar und lassen sich häufig nicht rückgängig machen. Der Nutzer entscheidet selbst, welche Aktionen er ausführt, und prüft sie vorher.
+
+2. Fehleingaben und Bedienung
+Der Anbieter haftet nicht für Schäden, die der Nutzer selbst verursacht, insbesondere durch
+– fehlerhafte, unvollständige oder versehentliche Eingaben und eingefügte Texte,
+– Befehle auf dem falschen System oder mit zu weitreichenden Rechten,
+– das Bestätigen unbekannter oder geänderter Host-Keys ohne Prüfung,
+– das Überschreiben oder Löschen von Dateien,
+– die Weitergabe von Passwörtern, Schlüsseln oder Team-Dateien,
+– Zugriffe auf Systeme ohne die erforderliche Berechtigung.
+
+3. Systeme und Leistungen Dritter
+Der Anbieter hat keinen Einfluss auf Server, Netzwerke, Betriebssysteme, WSL-Distributionen und Programme Dritter und übernimmt keine Gewähr für deren Verfügbarkeit, Sicherheit oder Inhalte.
+
+4. Installation und Reparatur von WSL
+Die Reparatur ändert auf Wunsch des Nutzers Einstellungen von Windows und kann laufende Distributionen beenden. Vorher sind offene Arbeiten zu speichern und wichtige Daten zu sichern. Ein bestimmter Erfolg der Reparatur wird nicht zugesagt.
+
+5. Datensicherung
+Der Nutzer ist für eine regelmäßige, seinem Risiko angemessene Datensicherung verantwortlich.
+
+6. Kritische Einsatzbereiche
+Die Software ist nicht für Umgebungen bestimmt, in denen ein Ausfall unmittelbar zu Personenschäden oder schweren Sach- oder Umweltschäden führen kann.
+
+7. Unentgeltliche Überlassung
+Die Software und alle Lizenzen werden unentgeltlich überlassen, so wie sie sind. Der Anbieter haftet deshalb nur für Vorsatz und grobe Fahrlässigkeit (§ 521 BGB) und für Mängel nur, wenn er sie arglistig verschwiegen hat (§ 524 BGB).
+
+8. Grenzen dieses Haftungsausschlusses
+Unberührt bleiben die Haftung für Schäden aus der Verletzung von Leben, Körper oder Gesundheit, die Haftung nach dem Produkthaftungsgesetz und jede weitere Haftung, die gesetzlich nicht ausgeschlossen werden kann.
+
+Anbieter: GrabDEV David Moes & Gerard Grommek GbR, Anschriften im Impressum: https://grabdev.net/impressum

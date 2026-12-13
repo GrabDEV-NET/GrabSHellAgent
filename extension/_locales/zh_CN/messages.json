@@ -1,0 +1,22 @@
+{
+  "description": {"message": "使用 GrabSHellAgent 中的 SSH 密钥登录网站。私钥绝不会离开代理。"},
+  "choose": {"message": "从 GrabSHellAgent 选择密钥"},
+  "waiting": {"message": "正在等待 GrabSHellAgent …"},
+  "confirm_account": { "message": "已签名。请检查名称并在页面上确认以创建帐户。" },
+  "file_only": {"message": "此页面只接受私钥文件。代理绝不会交出私钥，因此无法在此使用。"},
+  "status_ready": {"message": "就绪，密钥：$KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "打开登录页面以使用代理。"},
+  "enabled": {"message": "可识别此网站上的 SSH 密钥登录。"},
+  "disabled": {"message": "未在此网站上启用。"},
+  "enable": {"message": "在此网站上启用"},
+  "disable": {"message": "在此网站上停用"},
+  "error_no_host": {"message": "未安装 GrabSHell 0.1.11 或更高版本。"},
+  "error_no_agent": {"message": "GrabSHellAgent 未运行。"},
+  "error_old_agent": {"message": "GrabSHellAgent 版本过旧，请更新。"},
+  "error_no_keys": {"message": "GrabSHellAgent 中还没有密钥。"},
+  "error_busy": {"message": "GrabSHellAgent 正在询问。"},
+  "error_expired": {"message": "用时过长，请重试。"},
+  "error_refused": {"message": "未使用密钥。"},
+  "error_bad_request": {"message": "GrabSHellAgent 不接受此页面的请求。"},
+  "error_changed": {"message": "页面未按预期工作。请使用其他方式登录。"}
+}

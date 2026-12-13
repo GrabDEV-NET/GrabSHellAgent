@@ -1,0 +1,22 @@
+{
+  "description": {"message": "سجّل الدخول إلى مواقع الويب بمفاتيح SSH في GrabSHellAgent. لا يغادر المفتاح الخاص الوكيل أبدًا."},
+  "choose": {"message": "اختر مفتاحًا من GrabSHellAgent"},
+  "waiting": {"message": "في انتظار GrabSHellAgent …"},
+  "confirm_account": { "message": "تم التوقيع. تحقق من الاسم ثم أكِّد في الصفحة لإنشاء الحساب." },
+  "file_only": {"message": "لا تقبل هذه الصفحة إلا ملف المفتاح الخاص. لا يسلّمه الوكيل أبدًا، لذلك لا يمكن استخدامه هنا."},
+  "status_ready": {"message": "جاهز، المفاتيح: $KEYS$", "placeholders": {"keys": {"content": "$1"}}},
+  "not_here": {"message": "افتح صفحة تسجيل دخول لاستخدام الوكيل فيها."},
+  "enabled": {"message": "يتم التعرف على تسجيل الدخول بمفتاح SSH في هذا الموقع."},
+  "disabled": {"message": "غير مُفعّل في هذا الموقع."},
+  "enable": {"message": "تفعيل في هذا الموقع"},
+  "disable": {"message": "تعطيل في هذا الموقع"},
+  "error_no_host": {"message": "لم يتم تثبيت GrabSHell 0.1.11 أو أحدث."},
+  "error_no_agent": {"message": "GrabSHellAgent لا يعمل."},
+  "error_old_agent": {"message": "إصدار GrabSHellAgent قديم جدًا. يُرجى تحديثه."},
+  "error_no_keys": {"message": "لا توجد مفاتيح في GrabSHellAgent بعد."},
+  "error_busy": {"message": "يطرح GrabSHellAgent سؤالًا بالفعل."},
+  "error_expired": {"message": "استغرق ذلك وقتًا طويلًا. حاول مرة أخرى."},
+  "error_refused": {"message": "لم يُستخدم المفتاح."},
+  "error_bad_request": {"message": "لا يقبل GrabSHellAgent طلب هذه الصفحة."},
+  "error_changed": {"message": "لا تعمل الصفحة كما هو متوقع. سجّل الدخول بطريقة أخرى."}
+}

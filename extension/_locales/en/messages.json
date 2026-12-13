@@ -1,0 +1,22 @@
+{
+  "description": { "message": "Log in to web sites with the SSH keys of GrabSHellAgent. The private key never leaves the agent." },
+  "choose": { "message": "Choose key from GrabSHellAgent" },
+  "waiting": { "message": "Waiting for GrabSHellAgent …" },
+  "confirm_account": { "message": "Signed. Check the name and confirm on the page to create the account." },
+  "file_only": { "message": "This page only accepts the private key file. The agent never hands it out, so you cannot log in with it here." },
+  "status_ready": { "message": "Ready, keys: $KEYS$", "placeholders": { "keys": { "content": "$1" } } },
+  "not_here": { "message": "Open a login page to use the agent there." },
+  "enabled": { "message": "Logins with an SSH key are recognized on this site." },
+  "disabled": { "message": "Not enabled on this site." },
+  "enable": { "message": "Enable on this site" },
+  "disable": { "message": "Disable on this site" },
+  "error_no_host": { "message": "GrabSHell 0.1.11 or newer is not installed." },
+  "error_no_agent": { "message": "GrabSHellAgent is not running." },
+  "error_old_agent": { "message": "GrabSHellAgent is too old. Please update it." },
+  "error_no_keys": { "message": "GrabSHellAgent has no keys yet." },
+  "error_busy": { "message": "GrabSHellAgent is already asking a question." },
+  "error_expired": { "message": "That took too long. Please try again." },
+  "error_refused": { "message": "The key was not used." },
+  "error_bad_request": { "message": "GrabSHellAgent does not accept the request of this page." },
+  "error_changed": { "message": "The page does not work as expected. Please use another way to log in." }
+}
