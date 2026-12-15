@@ -6,7 +6,8 @@ namespace GrabSHell.Agent;
 internal static class Autostart
 {
     private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run", Name = "GrabSHellAgent";
-    private static string Command => $"\"{Environment.ProcessPath}\" --tray";
+    // In the package the folder changes with every update, the alias stays
+    private static string Command => $"\"{(GrabSHell.App.AppPackage.IsPackaged ? GrabSHell.App.AppPackage.Alias("GrabSHellAgent.exe") : Environment.ProcessPath)}\" --tray";
 
     public static bool Enabled
     {

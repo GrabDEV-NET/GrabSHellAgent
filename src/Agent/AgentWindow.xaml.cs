@@ -43,6 +43,7 @@ public partial class AgentWindow : Window
         UpdateBox.SelectedValue = AppSettings.Load().Updates;
         UpdateBox.SelectionChanged += (_, _) => (AppSettings.Load() with { Updates = (UpdateInterval)UpdateBox.SelectedValue }).Save();
         if (app.Update is { } update) ShowUpdate(update);
+        if (AppPackage.IsPackaged) UpdateLabel.Visibility = UpdateBox.Visibility = Visibility.Collapsed; // the Store updates the package
         Refresh();
     }
 

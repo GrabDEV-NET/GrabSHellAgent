@@ -142,7 +142,8 @@ internal partial class InfoWindow : Window
             }
             stack.Children.Add(Card(T.S("license"), grid, top: 14));
         }
-        stack.Children.Add(Card(T.S("updates"), new StackPanel { Children = { new StackPanel { Orientation = Orientation.Horizontal, Children = { _check, _install } }, _status } }, top: 14));
+        if (!AppPackage.IsPackaged) // the Store updates the package
+            stack.Children.Add(Card(T.S("updates"), new StackPanel { Children = { new StackPanel { Orientation = Orientation.Horizontal, Children = { _check, _install } }, _status } }, top: 14));
         return new ScrollViewer { Content = stack, VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
     }
 

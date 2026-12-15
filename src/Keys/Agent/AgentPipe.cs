@@ -1,4 +1,6 @@
+using System.Diagnostics;
 using System.IO.Pipes;
+using System.Runtime.InteropServices;
 
 namespace GrabSHell.Core.Agent;
 
@@ -52,12 +54,56 @@ public sealed class AgentPipeServer : IDisposable
         {
             try
             {
+                var client = ClientOf(pipe);
                 while (await AgentMessage.ReadAsync(pipe, _cts.Token).ConfigureAwait(false) is { } request)
-                    await AgentMessage.WriteAsync(pipe, _agent.Handle(request), _cts.Token).ConfigureAwait(false);
+                    await AgentMessage.WriteAsync(pipe, _agent.Handle(request, client), _cts.Token).ConfigureAwait(false);
             }
             catch (Exception ex) when (ex is IOException or FormatException or OperationCanceledException) { }
         }
     }
 
     public void Dispose() => _cts.Cancel();
+
+    /// <summary>
+    /// The program at the other end, as Windows knows it (the program cannot choose it), e.g. "ssh.exe · 1234". Null if unknown.
+    /// </summary>
+    internal static string? ClientOf(NamedPipeServerStream pipe)
+    {
+        if (!OperatingSystem.IsWindows() || !GetNamedPipeClientProcessId(pipe.SafePipeHandle, out uint id)) return null;
+        string name;
+        try
+        {
+            using var process = Process.GetProcessById((int)id);
+            name = Path.GetFileName(ProcessPath((int)id) ?? process.ProcessName + ".exe");
+        }
+        catch (Exception ex) when (ex is ArgumentException or InvalidOperationException or System.ComponentModel.Win32Exception) { name = "?"; }
+        return $"{SignData.Clean(name)} · {id}";
+    }
+
+    /// <summary>Also for programs of the user with higher rights, where Process.MainModule fails.</summary>
+    private static string? ProcessPath(int id)
+    {
+        const uint queryLimited = 0x1000;
+        nint handle = OpenProcess(queryLimited, false, (uint)id);
+        if (handle == 0) return null;
+        try
+        {
+            var buffer = new char[1024];
+            int size = buffer.Length;
+            return QueryFullProcessImageName(handle, 0, buffer, ref size) ? new string(buffer, 0, size) : null;
+        }
+        finally { CloseHandle(handle); }
+    }
+
+    [DllImport("kernel32.dll", SetLastError = true)]
+    private static extern bool GetNamedPipeClientProcessId(Microsoft.Win32.SafeHandles.SafePipeHandle pipe, out uint id);
+
+    [DllImport("kernel32.dll", SetLastError = true)]
+    private static extern nint OpenProcess(uint access, bool inherit, uint id);
+
+    [DllImport("kernel32.dll", EntryPoint = "QueryFullProcessImageNameW", CharSet = CharSet.Unicode, SetLastError = true)]
+    private static extern bool QueryFullProcessImageName(nint process, uint flags, [Out] char[] name, ref int size);
+
+    [DllImport("kernel32.dll")]
+    private static extern bool CloseHandle(nint handle);
 }

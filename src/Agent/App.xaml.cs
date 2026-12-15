@@ -29,7 +29,7 @@ public partial class App : Application
 
     public App()
     {
-        Keys = new KeyAgent(key => Dispatcher.Invoke(() => Confirm(key)).GetAwaiter().GetResult() == 0, key => Dispatcher.Invoke(() => AskPassphrase(key)).GetAwaiter().GetResult());
+        Keys = new KeyAgent(question => Dispatcher.Invoke(() => Confirm(question)).GetAwaiter().GetResult() == 0, key => Dispatcher.Invoke(() => AskPassphrase(key)).GetAwaiter().GetResult());
         Keys.WebLogin = new(Keys, new WebLoginPrompt(Dispatcher), () =>
         {
             try { return Sites.Load(); }
@@ -78,6 +78,7 @@ public partial class App : Application
         expiry.Tick += (_, _) => { if (Keys.Keys.Count(k => k.IsUnlocked) != _window?.UnlockedCount) _window?.Refresh(); };
         expiry.Start();
         CreateTrayIcon();
+        BrowserBridge.Register();
         LoadStoredKeys();
         if (!tray) ShowWindow();
         StartUpdateChecks();
@@ -174,6 +175,7 @@ public partial class App : Application
         timer.Tick += async (_, _) =>
         {
             timer.Interval = TimeSpan.FromHours(6);
+            if (AppPackage.IsPackaged) return; // the Store updates the package
             var interval = AppSettings.Load().Updates;
             if (Update is not null || interval == Core.Updates.UpdateInterval.Never) return;
             if (!UpdateFlow.Checker.IsDue(interval, DateOnly.FromDateTime(DateTime.Today))) Update = UpdateFlow.Checker.Cached(Product.Version); // checked by GrabSHell
@@ -231,11 +233,20 @@ public partial class App : Application
         catch (Exception ex) when (ex is CryptographicException or IOException or UnauthorizedAccessException) { } // applies until the agent ends
     }
 
-    /// <summary>Stays in front, like the question for a passphrase.</summary>
-    private static Task<int> Confirm(AgentKey key) => new Notice(null, T.S("agent_question", key.Name), "GrabSHellAgent", NoticeKind.Question, [T.S("yes"), T.S("no")], 1, key.Fingerprint)
+    /// <summary>Stays in front, like the question for a passphrase. Says who asks and for what, so that a question at the wrong moment stands out.</summary>
+    private static Task<int> Confirm(SignQuestion question) => new Notice(null, T.S("agent_question", SignData.Clean(question.Key.Name)), "GrabSHellAgent", NoticeKind.Question,
+        [T.S("yes"), T.S("no")], 1, Details(question))
     {
         Owner = null, Topmost = true, ShowInTaskbar = true, WindowStartupLocation = WindowStartupLocation.CenterScreen,
     }.AskAsync();
+
+    private static string Details(SignQuestion question)
+    {
+        var lines = new List<string> { question.Key.Fingerprint, "", T.S("agent_program", question.Client ?? T.S("agent_program_unknown")) };
+        if (question.User is { } user) lines.Add($"{T.S("user")}: {user}");
+        if (question.Namespace is { } space) lines.Add(T.S("agent_signature", space.Length > 0 ? space : "?"));
+        return string.Join("\n", lines);
+    }
 
     protected override void OnExit(ExitEventArgs e)
     {

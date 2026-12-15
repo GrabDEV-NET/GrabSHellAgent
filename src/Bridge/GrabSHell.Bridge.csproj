@@ -11,4 +11,19 @@
     <ProjectReference Include="..\Keys\GrabSHell.Keys.csproj" />
     <Content Include="GrabSHellBridge.*.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
+  <!--
+    Release (installer) allows only the extension from the Chrome Web Store. The ID of the unpacked extension comes from the public
+    "key" in extension/manifest.json, so any unpacked extension could copy it; it is added only to Debug builds, for tests.
+  -->
+  <PropertyGroup>
+    <StoreOrigin>"chrome-extension://gbmbjhophcgbipnikccchegkgcifjhak/"</StoreOrigin>
+    <UnpackedOrigin>"chrome-extension://ckcgiibjlkofamflbpaemojefbckkhoc/"</UnpackedOrigin>
+  </PropertyGroup>
+  <Target Name="AllowUnpackedExtension" AfterTargets="CopyFilesToOutputDirectory" Condition="'$(Configuration)' == 'Debug'">
+    <ItemGroup>
+      <ChromeManifest Include="$(OutDir)GrabSHellBridge.chrome*.json" />
+    </ItemGroup>
+    <WriteLinesToFile File="%(ChromeManifest.FullPath)" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="$([System.IO.File]::ReadAllText('%(ChromeManifest.FullPath)').Replace('$(StoreOrigin)]', '$(StoreOrigin), $(UnpackedOrigin)]'))" />
+  </Target>
 </Project>

@@ -1,5 +1,6 @@
 using System.Buffers.Binary;
 using System.ComponentModel;
+using GrabSHell.App;
 using System.IO;
 using System.IO.MemoryMappedFiles;
 using System.Runtime.InteropServices;
@@ -93,7 +94,8 @@ internal sealed class PageantWindow : IDisposable
     private byte[] Handle(byte[] request)
     {
         var frame = new DispatcherFrame();
-        var task = Task.Run(() => _agent.Handle(request));
+        // The program behind the shared memory cannot be found out for sure (its name is chosen by the program), so only the way is named
+        var task = Task.Run(() => _agent.Handle(request, T.S("agent_pageant")));
         task.ContinueWith(_ => frame.Continue = false, TaskScheduler.Default);
         Dispatcher.PushFrame(frame);
         return task.GetAwaiter().GetResult();

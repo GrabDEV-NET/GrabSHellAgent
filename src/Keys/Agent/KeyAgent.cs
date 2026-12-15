@@ -7,11 +7,22 @@ namespace GrabSHell.Core.Agent;
 /// <summary>
 /// Signs with private keys, which the protocol never hands out: it only offers the public keys and signatures.
 /// </summary>
-/// <param name="confirm">Asks the user whether a program may use the key.</param>
+/// <param name="confirm">Asks the user whether a program may use the key, and shows for what.</param>
 /// <param name="unlock">Asks for the passphrase and returns the decrypted key, or null if the user refuses.</param>
 /// <remarks>Both functions may block for as long as the user needs, so <see cref="Handle"/> must not run on the thread of the windows.</remarks>
-public sealed class KeyAgent(Func<AgentKey, bool> confirm, Func<AgentKey, PrivateKeyFile?>? unlock = null)
+public sealed class KeyAgent(Func<SignQuestion, bool> confirm, Func<AgentKey, PrivateKeyFile?>? unlock = null, TimeProvider? clock = null)
 {
+    /// <summary>
+    /// After this many refusals in a row, questions are refused without asking for <see cref="Pause"/>: a program could otherwise
+    /// ask again and again until the user clicks "yes" by mistake. Any "yes" starts again.
+    /// </summary>
+    public const int MaxRefusals = 3;
+    public static readonly TimeSpan Pause = TimeSpan.FromSeconds(30);
+    private readonly TimeProvider _clock = clock ?? TimeProvider.System;
+    private readonly Lock _refusalLock = new();
+    private int _refusals;
+    private DateTimeOffset _pausedUntil;
+
     /// <summary>A passphrase was entered. Raised on any thread.</summary>
     public event Action? Unlocked;
 
@@ -62,7 +73,8 @@ public sealed class KeyAgent(Func<AgentKey, bool> confirm, Func<AgentKey, Privat
     }
 
     /// <summary>Answers one protocol message (without the length prefix).</summary>
-    public byte[] Handle(ReadOnlySpan<byte> request)
+    /// <param name="client">The asking program, shown in the question; null if not known for sure.</param>
+    public byte[] Handle(ReadOnlySpan<byte> request, string? client = null)
     {
         try
         {
@@ -70,7 +82,7 @@ public sealed class KeyAgent(Func<AgentKey, bool> confirm, Func<AgentKey, Privat
             return request[0] switch
             {
                 AgentMessage.RequestIdentities => ListKeys(Keys),
-                AgentMessage.SignRequest => Sign(request[1..]),
+                AgentMessage.SignRequest => Sign(request[1..], client),
                 AgentMessage.Extension => Extension(request[1..]),
                 _ => [AgentMessage.Failure], // adding, removing and locking is only possible in the window
             };
@@ -103,23 +115,23 @@ public sealed class KeyAgent(Func<AgentKey, bool> confirm, Func<AgentKey, Privat
         return writer.ToArray();
     }
 
-    private byte[] Sign(ReadOnlySpan<byte> body)
+    private byte[] Sign(ReadOnlySpan<byte> body, string? client)
     {
         var reader = new WireReader(body);
         byte[] blob = reader.Bytes(), data = reader.Bytes();
         uint flags = reader.UInt32();
         var key = Keys.FirstOrDefault(k => k.PublicBlob.AsSpan().SequenceEqual(blob));
-        return key is not null && Sign(key, data, flags, confirmed: false) is { } signature ? new WireWriter(AgentMessage.SignResponse).Bytes(signature).ToArray() : [AgentMessage.Failure];
+        return key is not null && Sign(key, data, flags, client) is { } signature ? new WireWriter(AgentMessage.SignResponse).Bytes(signature).ToArray() : [AgentMessage.Failure];
     }
 
     /// <summary>The user has already agreed to this use. A locked key still asks for its passphrase. Null if that is refused.</summary>
     internal byte[]? SignConfirmed(AgentKey key, byte[] data)
     {
-        try { return Sign(key, data, AgentMessage.RsaSha512, confirmed: true); }
+        try { return Sign(key, data, AgentMessage.RsaSha512, client: null, confirmed: true); }
         catch (Exception ex) when (ex is SshException or ObjectDisposedException or System.Security.Cryptography.CryptographicException) { return null; }
     }
 
-    private byte[]? Sign(AgentKey key, byte[] data, uint flags, bool confirmed)
+    private byte[]? Sign(AgentKey key, byte[] data, uint flags, string? client, bool confirmed = false)
     {
         var name = key.Type != "ssh-rsa" ? key.Type
             : (flags & AgentMessage.RsaSha512) != 0 ? "rsa-sha2-512"
@@ -131,7 +143,7 @@ public sealed class KeyAgent(Func<AgentKey, bool> confirm, Func<AgentKey, Privat
         {
             if (key.IsUnlocked) // perhaps only since another program has asked
             {
-                if (ask && !confirm(key)) return null;
+                if (ask && !Ask(SignQuestion.For(key, data, client))) return null;
                 if (key.TrySign(name, data, out signature)) return signature;
             }
             if (unlock?.Invoke(key) is not { } opened) return null; // entering the passphrase is also the permission
@@ -140,5 +152,18 @@ public sealed class KeyAgent(Func<AgentKey, bool> confirm, Func<AgentKey, Privat
         }
         Unlocked?.Invoke();
         return signature;
+    }
+
+    private bool Ask(SignQuestion question)
+    {
+        lock (_refusalLock)
+            if (_clock.GetUtcNow() < _pausedUntil) return false;
+        bool allowed = confirm(question);
+        lock (_refusalLock)
+        {
+            _refusals = allowed ? 0 : _refusals + 1;
+            if (_refusals >= MaxRefusals) (_refusals, _pausedUntil) = (0, _clock.GetUtcNow() + Pause);
+        }
+        return allowed;
     }
 }

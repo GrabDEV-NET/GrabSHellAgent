@@ -8,7 +8,7 @@
       <Button x:Name="VersionButton" DockPanel.Dock="Right" Margin="14,0,0,0" Padding="8,3" ToolTip="{a:T about}" Click="OnAbout" />
       <TextBlock x:Name="StatusText" DockPanel.Dock="Right" VerticalAlignment="Center" Opacity="0.8" />
       <CheckBox x:Name="AutostartBox" Content="{a:T autostart}" Click="OnAutostart" />
-      <TextBlock Margin="24,0,8,0" VerticalAlignment="Center" Text="{a:T update_auto}" />
+      <TextBlock x:Name="UpdateLabel" Margin="24,0,8,0" VerticalAlignment="Center" Text="{a:T update_auto}" />
       <ComboBox x:Name="UpdateBox" Width="150" HorizontalAlignment="Left" DisplayMemberPath="Value" SelectedValuePath="Key" AutomationProperties.Name="{a:T update_auto}" />
     </DockPanel>
     <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,10">
